@@ -1,0 +1,1147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    --primary-color1: #1D2A36C7;
+    --primary-color2: #f0f0f0;
+    --primary-color3: #B4CE13;
+    --primary-color4: #2D4717;
+    --primary-color5: #848935;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url('https://clicksergipe.com.br/medias/thumbs?arquivo=1%2Fconteudos%2F2025%2F01%2F%2FVud5JDJr3JaHGcB5WRvcrQY5fvkd1HsCoUssmiXt.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 1vh;
+    overflow-y: scroll;
+    font-family: "Nekst 2", sans-serif;
+    overflow-x: hidden;
+}
+
+.urbane-logo {
+    max-width: 20%;
+    width: 18%;
+    position: relative;
+    top: -41px;
+    left: 6%;
+}
+
+.titulo-sobreurbane {
+    color: var(--primary-color2);
+    font-size: 70px;
+    text-align: center;
+}
+
+nav {
+    background-color: var(--primary-color1);
+    position: relative;
+    top: -220px;
+    height: 14vh;
+    text-align: center;
+}
+
+li,a {
+    color: var(--primary-color2);
+    text-decoration: none;
+    display: inline-block;
+    flex-direction: column;
+    padding: 0px 13px;
+    position: relative;
+    top: 16px;
+    font-size: 12px;
+    font-weight: 400;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+}
+
+li,a:hover {
+    color: #B4CE13;
+}
+
+.input-cliente {
+    float: right;
+    cursor: pointer;
+    position: relative;
+    right: 14%;
+    top: -289px;
+    background-color: var(--primary-color1);
+    color: var(--primary-color3);
+    font-weight: bold;
+    max-width: 20%;
+    width: 14%;
+    height: 7vh;
+    border: 1px solid var(--primary-color3);
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.input-consultor {
+    background-color: var(--primary-color3);
+    color: var(--primary-color4);
+    font-weight: bold;
+    max-width: 200px;
+    width: 181px;
+    height: 7vh;
+    border-radius: 7px;
+    cursor: pointer;
+    float: right;
+    position: relative;
+    left: 639%;
+    top: -305px;
+    border: none;
+    font-size: 12px;
+}
+
+.conteiner-inferior {
+    background-color: var(--primary-color5);
+    position: relative;
+    top: 50px;
+    height: 32vh;
+}
+
+.titulo-equip {
+    color: var(--primary-color2);
+    padding-left: 7%;
+    position: relative;
+    top: 24%;
+}
+
+.b-urbane {
+    color: var(--primary-color2);
+    font-weight: bold;
+    font-size: 16pt;
+    padding-left: 7%;
+    line-height: 7.7;
+}
+
+.span-tel {
+    color: var(--primary-color2);
+    font-size: 36pt;
+    padding-left: 30%;
+    font-weight: bold;
+    position: relative;
+    top: -44px;
+}
+
+.input-centralvendas {
+    background-color: var(--primary-color4);
+    color: var(--primary-color2);
+    max-width: 360px;
+    width: 359px;
+    height: 6vh;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    left: 234%;
+    top: -100px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.titulo-inovacao {
+    padding-top: 7%;
+    padding-left: 7%;
+    font-size: 40px;
+    color: #454545;
+    font-weight: bold;
+}
+
+.p-urbane {
+    font-weight: 400;
+    color: #454545;
+    font-weight: bold;
+    padding-left: 7%;
+    padding-top: 1%;
+}
+
+.span-urbane {
+    color: #454545;
+    font-weight: bold;
+    font-weight: 400;
+    font-weight: bold;
+    position: relative;
+    top: 24px;
+    left: 7%;
+}
+
+.conteiner-inferior2 {
+    background-color: #454545;
+    position: relative;
+    top: 1300%;
+    height: 96vh;
+    min-height: 200vh;
+}
+
+.titulo-define {
+    color: var(--primary-color2);
+    font-weight: 400;
+    font-size: 35px;
+    font-weight: bold;
+    padding-left: 7%;
+    padding-top: 2%;
+}
+
+.conteiner-busca {
+    max-width: 350px;
+    width: 342px;
+    height: 33vh;
+    border-radius: 7px;
+    border-color:#B4CE13;
+    border: 1px solid #B4CE13;
+    z-index: 1;
+    position: relative;
+    left: 8%;
+    top: 4%;
+}
+
+.busca-logo {
+    max-width: 30%;
+    width: 29%;
+    position: relative;
+    left: 34%;
+}
+
+.titulo-atencao {
+    color: var(--primary-color2);
+    font-size: 20px;
+    text-align: center;
+    padding-top: 3%;
+    font-weight: 500;
+}
+
+.p-projetos {
+    color: var(--primary-color2);
+    text-align: center;
+    padding-top: 4%;
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+}
+
+.conteiner-exclusividade {
+    max-width: 350px;
+    width: 342px;
+    height: 33vh;
+    border-radius: 7px;
+    border-color: #B4CE13;
+    border: 1px solid #B4CE13;
+    z-index: 1;
+    position: relative;
+    left: 35%;
+    top: -158px;
+}
+
+.coroa-logo {
+    max-width: 40%;
+    width: 24%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 36%;
+    top: 8px;
+}
+
+.titulo-exclusividade {
+    color: var(--primary-color2);
+    font-size: 20px;
+    text-align: center;
+    font-weight: 500;
+    padding-top: 8%;
+}
+
+.paragrafo-exclusivo {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+    padding-top: 4%;
+}
+
+.conteiner-conexaofuturo {
+    max-width: 350px;
+    width: 342px;
+    height: 33vh;
+    border-radius: 7px;
+    border-color: #B4CE13;
+    border: 1px solid #B4CE13;
+    z-index: 1;
+    position: relative;
+    left: 62%;
+    top: -366px;
+}
+
+.conexao-logo {
+    max-width: 30%;
+    width: 24%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 35%;
+    top: 4px;
+}
+
+.titulo-conexao {
+    color: var(--primary-color2);
+    font-size: 20px;
+    text-align: center;
+    font-weight: 500;
+    padding-top: 8%;
+}
+
+.paragrafo-construir {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+    padding-top: 4%;
+}
+
+.missao-logo {
+    max-width: 10%;
+    width: 9%;
+    position: relative;
+    top: -350px;
+    left: 8%;
+    mix-blend-mode: multiply;
+}
+
+.span-missao {
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Nekst 2", Sans-serif;
+    position: relative;
+    top: -372px;
+    right: 61%;
+    color: var(--primary-color2);
+}
+
+.paragrafo-imoveis {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: start;
+    position: relative;
+    top: -338px;
+    color: var(--primary-color2);
+    font-family: "Nekst 2", sans-serif;
+    line-height: 27px;
+    left: 8%;
+}
+
+.visao-logo {
+    max-width: 10%;
+    width: 8%;
+    position: relative;
+    left: 51%;
+    top: -640px;
+    mix-blend-mode: multiply;
+}
+
+.span-visao {
+    position: relative;
+    top: -660px;
+    right: 37%;
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Nekst 2", sans-serif;
+    color: var(--primary-color2);
+}
+
+.paragrafo-visao {
+    padding-left: 48%;
+    position: relative;
+    top: -631px;
+    color: var(--primary-color2);
+    line-height: 27px;
+    font-family: "Nekst2", sans-serif;
+}
+
+.diamante-logo {
+    max-width: 20%;
+    width: 10%;
+    position: relative;
+    top: -590px;
+    mix-blend-mode: multiply;
+    left: 17%;
+}
+
+.span-valores {
+    position: relative;
+    right: 26%;
+    top: -590px;
+    font-weight: 400;
+    color: var(--primary-color2);
+    font-size: 30px;
+}
+
+.card-etica {
+    border-color: #B4CE13;
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-radius: 4px 4px 4px 4px;
+    border-width: 1px 1px 1px 1px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.19);
+    position: relative;
+    top: -540px; 
+    left: 7%;
+    max-width: 280px;
+    width: 272px;
+    height: 38vh;
+}
+
+.h2-etica {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--primary-color2);
+    position: relative;
+    left: 1%;
+    text-align: center;
+    top: 34px;
+}
+
+.paragrafo-etica {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #B1B1B1;
+    text-align: center;
+    padding-top: 20%;
+}
+
+.etica-logo {
+    max-width: 40%;
+    width: 34%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 30%;
+}
+
+.card-social {
+    border-color: #B4CE13;
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-radius: 4px 4px 4px 4px;
+    border-width: 1px 1px 1px 1px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.19);
+    max-width: 280px;
+    width: 272px;
+    height: 38vh;
+    position: relative;
+    left:29%;
+    top: -396px;
+}
+
+.responsabilidade-social {
+    max-width: 30%;
+    width: 24%;
+    position: relative;
+    left: 36%;
+    top: 4px;
+}
+
+
+.h2-responsabilidade {
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--primary-color2);
+    position: relative;
+    left: 2%;
+    text-align: center;
+    top: 18%;
+}
+
+.paragrafo-cultura {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+    text-align: center;
+    padding-top: 22%;
+}
+
+.card-compromisso {
+    border-color: #B4CE13;
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-radius: 4px 4px 4px 4px;
+    border-width: 1px 1px 1px 1px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.19);
+    max-width: 280px;
+    width: 272px;
+    height: 38vh;
+    position: relative;
+    left: 51%;
+    top: -635px;
+}
+
+.compromisso-logo2 {
+    max-width: 40%;
+    width: 30%;
+    position: relative;
+    left: 32%;
+}
+
+.titulo-compromisso {
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--primary-color2);
+    text-align: center;
+    padding-top: 10%;
+}
+
+.paragrafo-padrao {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+    text-align: center;
+    padding-top: 7%;
+}
+
+.card-sustentabilidade {
+    border-color: #B4CE13;
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-radius: 4px 4px 4px 4px;
+    border-width: 1px 1px 1px 1px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.19);
+    max-width: 280px;
+    width: 272px;
+    height: 38vh;
+    position: relative;
+    left: 73%;
+    top: -876px;
+}
+
+.sustentabilidade-logo {
+    max-width: 40%;
+    width: 36%;
+    position: relative;
+    left: 29%;
+    top: -10px;
+}
+
+.titulo-sustentabilidade {
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--primary-color2);
+    text-align: center;
+    padding-top: 5%;
+}
+
+.paragrafo-sustentavel {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+    text-align: center;
+    padding-top: 16%;
+}
+
+.card-fococliente {
+    border-color: #B4CE13;
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-radius: 4px 4px 4px 4px;
+    border-width: 1px 1px 1px 1px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.19);
+    max-width: 380px;
+    width: 373px;
+    height: 31vh;
+    position: relative;
+    top: -842px;
+    left: 7%;
+}
+
+.foco-clientelogo {
+    max-width: 30%;
+    width: 20%;
+    position: relative;
+    left: 39%;
+}
+
+.titulo-fococliente {
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--primary-color2);
+    text-align: center;
+    padding-top: 4%;
+}
+
+.paragrafo-foco {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+    text-align: center;
+    padding-top: 4%;
+}
+
+.card-inovacaomelhoria {
+    border-color: #B4CE13;
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-radius: 4px 4px 4px 4px;
+    border-width: 1px 1px 1px 1px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.19);
+    max-width: 380px;
+    width: 373px;
+    height: 31vh;
+    position: relative;
+    left: 36%;
+    top: -1037px;
+}
+
+.lampada-logo {
+    max-width: 30%;
+    width: 22%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 36%;
+    top: -20px;
+}
+
+.titulo-inovacao2 {
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--primary-color2);
+    text-align: center;
+}
+
+.paragrafo-inovacao2 {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+    text-align: center;
+    position: relative;
+    top: -1px;
+}
+
+.card-prazos {
+    border-color: #B4CE13;
+    padding: 10px 10px 10px 10px;
+    border-style: solid;
+    border-radius: 4px 4px 4px 4px;
+    border-width: 1px 1px 1px 1px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.19);
+    max-width: 380px;
+    width: 379px;
+    height: 31vh;
+    position: relative;
+    top: -1233px;
+    left: 65%;
+}
+
+.relogio-logo {
+    max-width: 30%;
+    width: 24%;
+    mix-blend-mode: multiply;
+    position: relative;
+    top: -10px;
+    left: 35%;
+}
+
+.titulo-prazos {
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--primary-color2);
+    text-align: center;
+}
+
+.paragrafo-prazos {
+    font-size: 12px;
+    font-weight: 400;
+    color: #B1B1B1;
+    text-align: center;
+    padding-top: 4%;
+}
+
+.titulo-reinventar {
+    text-align: center;
+    font-size: 57px;
+    font-weight: 400;
+    position: relative;
+    top: -1194px;
+    color: #454545;
+}
+
+.input-voltapagina {
+    cursor: pointer;
+    background-color: #AED15D;
+    font-family: "Nekst 2", Sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #2D4717;
+    fill: #2D4717;
+    position: relative;
+    top: -1160px;
+    left: 211%;
+    max-width: 250px;
+    width: 247px;
+    border-radius: 6px;
+    border: none;
+    height: 6vh;
+}
+
+.footer-inferior {
+    background-color: #848935;
+    position: relative;
+    top: -1060px;
+    height: 44vh;
+}
+
+.titulo-urbane {
+    font-weight: 400;
+    color: var(--primary-color2);
+    font-size: 35px;
+    padding-left: 14%;
+    position: relative;
+    top: 16%;
+}
+
+.paragrafo-urbane {
+    font-size: 18px;
+    color: var(--primary-color2);
+    font-weight: 300;
+    position: relative;
+    top: 23%;
+    left: 14%;
+}
+
+label {
+    color: var(--primary-color2);
+    letter-spacing: 0.6px;
+    font-weight: 300;
+    font-size: 15px;
+    padding-left: 37%;
+    position: relative;
+    top: -17px;
+}
+
+.label-email {
+    padding-left: 50%;
+    position: relative;
+    top: -66px;
+}
+
+.input-nome {
+    border-radius: 5px;
+    border: none;
+    height: 5vh;
+    position: relative;
+    left: 37%;
+    top: -8px;
+    color: #454545;
+}
+
+.input-email {
+    font-size: 12px;
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    border-radius: 5px;
+    max-width: 210px;
+    width: 209px;
+    height: 5vh;
+    border: none;
+    position: relative;
+    left: 50%;
+    top: -57px;
+    color: #454545;
+}
+
+.label-tel {
+    padding-left: 66%;
+    position: relative;
+    top: -115px;
+}
+
+.input-tel {
+    font-size: 12px;
+    font-weight: 400;
+    font-family: "Nekst 2", Sans-serif;
+    border-radius: 5px;
+    max-width: 210px;
+    width: 209px;
+    height: 5vh;
+    border: none;
+    position: relative;
+    color: #454545;
+    left: 66%;
+    top: -111px;
+}
+
+.input-assinar {
+    background-color: #B4CE13;
+    color: #2D4717;
+    font-weight: 700;
+    max-width: 150px;
+    width: 140px;
+    height: 6vh;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    left: 66%;
+    top: -112px;
+}
+
+.footer-inferior2 {
+    background-color: #1D2A36;
+    height: 65vh;
+    position: relative;
+    top: -1060px;
+}
+
+.urbane-logo2 {
+    max-width: 40%;
+    width: 30%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 18%;
+}
+
+.titulo-links {
+    color: var(--primary-color2);
+    font-weight: 400;
+    font-family: "Rubkik", Sans-serif;
+    font-size: 30px;
+    padding-left: 37%;
+    position: relative;
+    top: -80px;
+}
+
+.lista2 {
+    display: flex;
+    flex-direction: column;
+    padding-left: 35%;
+    position: relative;
+    top: -100px;
+    line-height: 3.0;
+}
+
+.titulo-conosco {
+    color: var(--primary-color2);
+    font-weight: 400;
+    font-family: "Rubkik", sans-serif;
+    font-size: 30px;
+    padding-left: 62%;
+    position: relative;
+    top: -325px;
+}
+
+.span-vendas {
+    color: var(--primary-color2);
+    font-size: 15px;
+    padding-left: 62%;
+    position: relative;
+    top: -310px;
+}
+
+.li-tel {
+    position: relative;
+    top: -310px;
+    left: 62%;
+}
+
+.span-cliente {
+    position: relative;
+    top: -276px;
+    color: var(--primary-color2);
+    font-size: 15px;
+    left: 62%;
+}
+
+.li-tel2 {
+    position: relative;
+    top: -274px;
+    left: 62%;
+}
+
+.li-urbane {
+    position: relative;
+    top: -250px;
+    left: 53%;
+}
+
+.span-trabalheconosco {
+    position: relative;
+    top: -216px;
+    color: var(--primary-color2);
+    font-size: 15px;
+    padding-left: 62%;
+}
+
+.li-meuurbane {
+    position: relative;
+    top: -220px;
+    left: 62%;
+}
+
+.zapp-logo {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    top: -1319px;
+    left: 82%;
+    mix-blend-mode: multiply;
+}
+
+.zap-logo2 {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    top: -1270px;
+    left: 82%;
+    mix-blend-mode: multiply;
+}
+
+.email-logo {
+    position: relative;
+    top: -1274px;
+    max-width: 10%;
+    mix-blend-mode: multiply;
+    width: 9%;
+    left: 226%;
+}
+
+.email-logo2 {
+    max-width: 10%;
+    width: 9%;
+    position: relative;
+    left: 117%;
+    top: -1210px;
+    mix-blend-mode: multiply;
+}
+
+.butao-insta {
+    background-color: #B4CE13;
+    border-radius: 6px;
+    height: 5vh;
+    max-width: 40px;
+    width: 32px;
+    cursor: pointer;
+    border: none;
+    position: relative;
+    left: 456%;
+    top: -1454px;
+}
+
+.insta-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -1488px;
+    left: 20%;
+    mix-blend-mode: multiply;
+}
+
+.butao-youtube {
+    background-color: #B4CE13;
+    border-radius: 6px;
+    height: 5vh;
+    max-width: 40px;
+    width: 32px;
+    cursor: pointer;
+    border: none;
+    position: relative;
+    top: -1524px;
+    left: 580%;
+}
+
+.youtube-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    left: 182px;
+    top: -1563px;
+    mix-blend-mode: multiply;
+}
+
+.butao-linkedin {
+    background-color: #B4CE13;
+    border-radius: 6px;
+    height: 5vh;
+    max-width: 40px;
+    width: 32px;
+    cursor: pointer;
+    border: none;
+    position: relative;
+    top: -1602px;
+    left: 710%;
+}
+
+.linkedin-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -1632px;
+    left: 45%;
+}
+
+.footer-final {
+    background-color: #848935;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -1352px;
+    height: 18vh;
+}
+
+.h2-centralvendas {
+    color: var(--primary-color2);
+    font-size: 18px;
+    font-weight: 600;
+    position: relative;
+    left: 5%;
+}
+
+.titulo-aju {
+    color: var(--primary-color2);
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    top: 30px;
+    right: 7%;
+}
+
+.h2-central2 {
+    color: var(--primary-color2);
+    font-size: 18px;
+    font-weight: 600;
+    padding-left: 3%;
+}
+
+.titulo-barra {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 20px;
+    color: var(--primary-color2);
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    top: 30px;
+    right: 12%;
+}
+
+.h2-solicite {
+    color: var(--primary-color2);
+    font-size: 18px;
+    font-weight: 600;
+    position: relative;
+    right: 5%;
+}
+
+.titulo-contato {
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--primary-color2);
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    top: 28px;
+    right: 12%;
+}
+
+.h1-ligacao {
+    color: var(--primary-color2);
+    font-size: 18px;
+    font-weight: 600;
+    position: relative;
+    right: 3%;
+}
+
+.h2-tel {
+    color: var(--primary-color2);
+    font-weight: 600;
+    font-size: 25px;
+    font-family: "Nekst 2", sans-serif;
+    padding-top: 4%;
+    position: relative;
+    right: 12%;
+}
+
+.h2-chamar {
+    color: var(--primary-color2);
+    font-size: 18px;
+    font-weight: 600;
+    position: relative;
+    right: 5%;
+}
+
+.titulo-zapp {
+    color: var(--primary-color2);
+    font-weight: 600;
+    font-size: 25px;
+    font-family: "Nekst 2", sans-serif;
+    padding-left: 88%;
+    position: relative;
+    top: -31px;
+}
+
+.local-logo {
+    max-width: 20%;
+    width: 17%;
+    position: relative;
+    top: -100px;
+    right: 3%;
+    mix-blend-mode: multiply;
+}
+
+.local-logo2 {
+    max-width: 20%;
+    width: 10%;
+    position: relative;
+    right: 33%;
+    top: -100px;
+    mix-blend-mode: multiply;
+}
+
+.email-logo3 {
+    max-width: 20%;
+    width: 10%;
+    position: relative;
+    right: 94%;
+    top: -100px;
+    mix-blend-mode: multiply;
+}
+
+.tel-logo {
+    max-width: 20%;
+    width: 12%;
+    position: relative;
+    left: 150%;
+    top: -170px;
+}
+
+.whatsapp-logo {
+    max-width: 20%;
+    width: 9%;
+    position: relative;
+    left: 117%;
+    top: -230px;
+}
+
+.span-copyright {
+    position: relative;
+    left: 25%;
+    top: 54px;
+    color: var(--primary-color2);
+    font-family: "Nekst 2", sans-serif;
+    font-weight: 400;
+    font-size: 14pt;
+}
+
+.ult-footer {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 0;
+    padding-top: 0;
+    background-color: var(--primary-color1);
+    min-height: 198vh;
+    opacity: 3.0;
+}
+
+
+
